@@ -37,7 +37,7 @@ str. Ceucari - str. Ion Creangă,27,RTEC,,11,19,7F71B6,FFFFFF
 str. Henri Coandă - or. Codru,9,PUA,Universitatea de Medicină - PMAN - Piața de Păsări - Spitalul Clinic Republican - str. Costiujeni,3,39,,
 "str. I. Creanga - or. Durlesti, Policlinica",12,PUA,"str. I. Creanga - or. Durlesti, Policlinica - str. Caucaz",3,86,,
 str. Independenței - com. Băcioi (Hamzeu),4,PUA,Tur/Retur: Chișinău - Băcioi (Hamzeu),3,63,,
-str. Ismail - bd. Mircea cel Bătrân,23,PUA,Centrul Mamei și a Copilului - Î.M.”Parcul Urban de Autobuze” - bd.Meșterul Manole,3,41,756FB3,FFFFFF
+str. Ismail - bd. Mircea cel Bătrân,23,PUA,"Circulație temporară cu abatere de traseu în sectorul Ciocana: autobuzele circulă pe bd. Mircea cel Bătrân, fiind deviate de pe str. P. Zadnipru și str. I. Vieru, în ambele sensuri.",3,41,756FB3,FFFFFF
 str. Ismail - com. Băcioi (Hamzeu),49,PUA,Chișinău - Băcioi (Hamzeu),3,69,,
 str. Ismail - or. Durlești,11,PUA,Teatrul de Operă și Balet - Piața D.Cantemir - or. Durlești - Gara Auto de Sud - Piața de Păsări,3,45,,
 str. Ismail - or. Sîngera - sat. Revaca,18,PUA,șos. Muncești,3,52,,
