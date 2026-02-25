@@ -1,6 +1,6 @@
 route_long_name,route_short_name,agency_id,route_desc,route_type,route_id,route_color,route_text_color
 Universitatea Agrară - or. Vatra,16,PUA,Universitatea Agrară - Calea Ieșilor - or. Vatra -  pentru zilele de odihnă,3,43,,
-Aeroport - Piața Marii Adunări Naționale,30,RTEC,,11,22,7E71B2,
+Aeroport - Piața Marii Adunări Naționale,30,RTEC,,11,22,FF0000,
 Gara Auto Sud-Vest - Gara,17,RTEC,,11,16,177041,FFFFFF
 Gara Auto Sud-Vest - Gara Auto Nord,9,RTEC,,11,15,A2D9F6,FFFFFF
 Parcul de Troleibuze nr. 2 - str. V.Dokuceaev,20,RTEC,,11,27,EDB370,FFFFFF
