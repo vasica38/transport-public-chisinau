@@ -1,0 +1,1255 @@
+stop_name,stop_code,stop_id,stop_lat,stop_lon
+Institutul Național de Administrație și Management Public,432,439,47.0013,28.777363
+"str. Schinoasa, 18",,883,46.9037,29.01915
+"str. Schinoasa, 18",,895,46.90375,29.01926
+Aeroportul Internațional,346,358,46.935383,28.935566
+"Asociația ""Franzeluța""",,600,46.98283,28.87855
+Asociația Medicală Teritorială Buiucani,496,499,47.03519,28.788067
+Asociația Medicală Teritorială Buiucani,559,517,47.03532,28.788073
+Asociația Medicală Teritorială Ciocana,514,527,47.03193,28.88603
+Asociația Medicală Teritorială Ciocana,515,528,47.03189,28.885555
+Asociația ”AgroMașina”,186,226,47.008556,28.880323
+Asociația ”Agromașina”,209,252,47.009686,28.878605
+Dispeceratul RTEC,185,225,47.00508,28.886976
+Dispeceratul RTEC,210,253,47.00543,28.88594
+Asociația ”Carmez”,19,42,46.99062,28.88364
+Asociația ”Carmez”,21,44,46.991116,28.88332
+Asociația ”Cerealiere”,189,229,47.020245,28.869102
+Asociația ”Cerealiere”,206,249,47.018185,28.870506
+Asociația ”Franzeluța”,264,310,46.98352,28.877909
+Asociația ”Franzeluța”,548,507,46.982597,28.877394
+Asociația ”Macon”,478,475,46.99498,28.905191
+Asociația ”Macon”,486,488,46.994953,28.905787
+Asociația ”MoldovaHidroMaș”,216,259,47.01675,28.887894
+str. Vadul lui Vodă,190,230,47.022896,28.867224
+str. Uzinelor,205,248,47.02235,28.86723
+Asociația ”Vinuri-Ialoveni”,443,451,46.96481,28.766956
+Asociația ”Zorile”,35,59,47.039,28.8034
+Aurica,447,455,46.954273,28.76989
+"șos. Muncești, 772",1,1225,46.94575,28.93548
+"șos. Muncești, 772",1,1226,46.94601,28.93532
+Baza Transport Auto nr. 31,293,344,47.048355,28.82584
+Baza Transport Auto nr. 31,296,351,47.04772,28.82653
+Baza de aprovizionare cu produse de metal,,879,46.91408,29.00468
+Baza de aprovizionare cu produse de metal,,899,46.91374,29.00395
+Baza petrolieră,,881,46.9113,29.01394
+Baza petrolieră,,897,46.91131,29.01408
+Biblioteca ”Spiridon Vangheli”,449,457,46.948082,28.773842
+Biserica ”Sf. Cuv. Parascheva”,502,459,46.940968,28.785913
+Budeștii Noi,,985,47.06699,28.97572
+Calea Basarabiei,192,232,47.02273,28.86031
+Calea Basarabiei,204,247,47.02249,28.859484
+Calea Ieșilor,34,58,47.03814,28.810024
+Calea Orheiului,248,294,47.0544,28.849897
+Calea Orheiului,257,303,47.04615,28.848759
+Calea Orheiului,91,119,47.044724,28.847748
+"str. Calea Orheiului, 115",422,415,47.0564,28.85224
+"str. Calea Orheiului, 115",423,401,47.05631,28.85249
+Calea Trușeniului,530,417,47.06129,28.747107
+Campusul Academic,274,321,46.994854,28.812767
+Scuarul „Miorița”,64,92,46.993824,28.814888
+Campusul Universitar,,717,47.05636,28.81768
+Cartierul Galata,344,356,46.941803,28.926367
+Cartierul Galata,348,360,46.942078,28.926418
+Cartierul Galata II,466,361,46.94395,28.923601
+Cartierul Galata-II,465,355,46.943584,28.92372
+Casa Presei,72,100,47.021313,28.830603
+Centrul Civic,,685,47.04745,28.89801
+Centrul Civic,,693,47.04745,28.89774
+Centrul Civic,542,501,47.040455,28.83557
+Centrul Civic,555,515,47.04065,28.83531
+Centrul Comercial DEPO,,543,47.03774,28.757568
+Centrul Comercial DEPO,,547,47.037537,28.757647
+Centrul Comercial ”Keramin”,187,227,47.01215,28.876291
+Centrul Comercial ”Keramin”,208,251,47.011627,28.876604
+Centrul Comercial ”Supraten”,117,146,47.042778,28.835602
+str. Ciocana,177,217,47.020107,28.887321
+str. Ciocana,217,260,47.0207,28.888268
+Centrul Comercial ”Supraten”,93,121,47.043083,28.835045
+Centrul Medicilor de Familie nr. 2,319,333,46.97723,28.858465
+Centrul Medicilor de Familie nr. 2,323,330,46.977264,28.859144
+Centrul Medicilor de Familie nr. 8,,1160,47.008907,28.891163
+Centrul Medicilor de Familie nr. 8,,1165,47.00913,28.89106
+Centrul Rep. de Diagnostică Veterinară,226,272,47.02471,28.78325
+Centrul Rep. de Diagnostică Veterinară,231,277,47.02482,28.782341
+Centrul de Excelență în Construcții,65,93,46.99313,28.820124
+Centrul de Excelență în Transporturi,265,311,46.986977,28.872988
+șos. Muncești,332,170,47.007572,28.86016
+Chișinău Arena Polivalentă,489,403,47.073765,28.860598
+"Ciocana Veche, str. Colonița",,943,47.03758,28.90377
+"Ciocana Veche, str. Colonița",,957,47.03751,28.9032
+Circul,44,68,47.03653,28.84978
+Circul,76,104,47.03598,28.84912
+Colegiul Tehnic al UTM,,621,47.01085,28.88909
+Colegiul de Muzică ”Ștefan Neaga”,285,325,46.989918,28.84536
+Colegiul de Muzică ”Ștefan Neaga”,287,338,46.98945,28.84536
+Complex Locativ Satul German,,1191,46.9556,28.90441
+Complex locativ Satul German,,1192,46.95622,28.90396
+Complexul Memorial ”Eternitate”,302,241,47.008442,28.832834
+Complexul Memorial ”Eternitate”,303,237,47.00867,28.833681
+Constantin Tănase,,570,47.02796,28.84023
+Cotitura Cricova,,574,47.1181,28.86791
+Cotitura Cricova,,822,47.11762,28.86754
+Cotitura Cricova,,862,47.11766,28.86808
+Cotitura Făurești,,807,47.13564,28.90983
+Cotitura Făurești,,813,47.13584,28.90956
+Creator-Mall - Magazin de mobilă,406,416,47.05761,28.75928
+Creator-Mall - magazin de mobilă,420,432,47.05707,28.759645
+Dispeceratul ISMAIL,,769,47.01824,28.84974
+Drumul spre Aeroport,358,371,46.949005,28.931538
+Drumul spre Aeroport,377,392,46.9489,28.931938
+Drumul spre Văduleni,,1002,47.08525,29.07647
+Drumul spre Văduleni,,1024,47.08532,29.07658
+Drumul spre s.Dumbrava,408,419,47.06869,28.723808
+Drumul spre s.Dumbrava,418,429,47.068504,28.724352
+EFES Vitanta,477,474,46.996857,28.899633
+EFES Vitanta,487,489,46.997074,28.89957
+str. Chiceră,,1143,47.06272,28.72378
+str. Chiceră,,1144,47.06264,28.72368
+Gara,13,34,47.011127,28.85824
+Gara,25,50,47.011105,28.858562
+Gara Auto Nord,,927,47.02306,28.86406
+Gara Auto Nord,191,231,47.023174,28.863995
+Gara Auto Sud-Vest,,777,46.99226,28.78791
+Gara Auto Sud-Vest,428,435,46.99342,28.789537
+Gara Auto Sud-Vest,57,84,46.991783,28.78928
+Gara Visterniceni,118,147,47.04108,28.84254
+Gara Visterniceni,92,120,47.041485,28.841803
+Grădina Botanică,317,183,46.97524,28.87503
+Grădina Botanică,335,184,46.974678,28.874626
+Grădina Publică ”Ștefan cel Mare”,47,72,47.02441,28.829094
+Grădina zoologică,,644,46.97451,28.86774
+Grădina zoologică,,673,46.97462,28.86744
+Hanul lui Vasile,,966,47.04887,28.92685
+Hanul lui Vasile,,990,47.04892,28.92671
+bd Constantin Negruzzi,26,51,47.01367,28.85389
+Hotelul ”Cosmos”,280,319,47.01471,28.854952
+Ialoveni (st.-terminus),503,460,46.9391,28.794203
+Institutul Mamei și a Copilului,,599,46.97974,28.87318
+Institutul Mamei și a Copilului,499,508,46.97969,28.87284
+str. Vl. Korolenko,,610,46.99081,28.82727
+str. N. Testemițanu,,650,46.9916,28.8287
+Institutul Oncologic,150,182,46.98998,28.825558
+Institutul de Chimie,,1120,47.00011,28.81829
+Institutul de Neurologie și Neurochirurgie,,1092,46.99643,28.82379
+Institutul de Științe ale Educației,,859,47.05752,28.8394
+Institutul de Științe ale Educației,,860,47.05704,28.83957
+"Intovarasirile Pomicole ""Mugurel""",,1137,47.05748,28.72765
+Judecătoria sect. Ciocana,127,157,47.047173,28.89085
+Judecătoria sect. Ciocana,83,111,47.046818,28.890207
+La Izvor,,1003,47.08307,29.08592
+"Liceul Teoretic ""Principesa Natalia Dadiani""",,741,47.04125,28.79799
+"Liceul Teoretic ""Principesa Natalia Dadiani""",,747,47.04059,28.79924
+Liceul Teoretic ”Orizont”,467,443,47.0146,28.750729
+Liceul ”George Călinescu”,245,291,47.065376,28.84401
+Liceul ”George Călinescu”,262,308,47.065266,28.844414
+"Magazinul ""PEGAS""",,726,47.0494,28.82308
+str. Lunca Bîcului,,616,46.98995,28.90841
+str. Lunca Bîcului,,633,46.98932,28.90836
+Magazinul Metro-2,342,353,46.964314,28.890537
+Magazinul Metro-2,350,363,46.96494,28.890224
+Magazinul alimentar,,705,47.06138,28.83653
+Magazinul alimentar,,709,47.06148,28.8363
+Magazinul ”Kaufland”,,1223,47.05344,28.89047
+Magazinul ”PEGAS”,,755,47.05086,28.82026
+Market,,885,46.89288,29.01395
+Market,,893,46.8928,29.01398
+Mitropolia,338,285,47.02704,28.8175
+str. Schinoasa,,882,46.90704,29.01713
+str. Schinoasa,,896,46.90707,29.01723
+Or. Vatra Primăria,,735,47.0747,28.73534
+"Or. Vatra, Iu. Gagarin",,734,47.07198,28.7385
+Parcul Gradina Botanica,1,1106,46.97652,28.87708
+Parcul Urban de Autobuze,,601,46.97951,28.88322
+Parcul Urban de Autobuze,,638,46.98018,28.88255
+Parcul Urban de Autobuze,1,1105,46.97884,28.88379
+Parcul de Troleibuze nr. 2,20,43,46.988605,28.88616
+Parcul de Troleibuze nr. 2,385,400,46.988667,28.886574
+Parcul de Troleibuze nr. 3,176,216,47.024845,28.887829
+Parcul de Troleibuze nr. 3,218,261,47.024643,28.888783
+Parcul ”Alunelul”,5,13,47.038174,28.80527
+Parcul ”La izvor”,3,9,47.0442,28.788689
+Parcul ”La izvor”,37,61,47.04457,28.78849
+Parcul ”Sfatul Țării”,448,456,46.950504,28.77229
+Parcul ”Valea Morilor”,237,283,47.02359,28.81804
+Parcul ”Valea Trandafirilor”,290,341,46.998714,28.851467
+LT „Dante Alighieri”,,748,47.02567,28.78913
+Piața D. Cantemir,6,15,47.037964,28.810085
+Piața Decebal,141,173,46.996937,28.859526
+Piața Decebal,299,342,46.998215,28.857748
+Piața Eroilor,,666,47.03815,28.86246
+Piața Marii Adunări Naționale,30,54,47.02328,28.834503
+Piața Marii Adunări Naționale,9,24,47.02641,28.829746
+Piața Ovidiu,167,206,47.01067,28.84295
+Piața P.Halippa,198,240,47.007477,28.828117
+Piața Pan Halippa,304,238,47.00804,28.830378
+Piața Pan Halippa,51,76,47.008423,28.827309
+Piața Pan Halippa,69,97,47.008904,28.827726
+Piața Unirii,452,465,46.94957,28.773067
+Piața Unirii Principatelor,110,139,47.028812,28.789076
+Piața Unirii Principatelor,99,128,47.02796,28.791122
+Policlinica Oncologică,131,161,46.989616,28.826254
+"sat. Ciorescu, str. Sf. Parascheva",,798,47.11917965,28.87514263
+"sat. Ciorescu, str. Sf. Parascheva",,821,47.11925266,28.87468666
+Pretura sect. Ciocana,331,155,47.040718,28.890377
+Primăria com. Bubuieci,482,484,46.984222,28.93797
+Primăria com. Trușeni,412,423,47.072517,28.69421
+Primăria com. Trușeni,414,425,47.07256,28.692236
+Primăria or. Durlești,438,447,47.01888,28.7657
+Primăria or. Sîngera,366,380,46.917118,28.973497
+Primăria or. Sîngera,368,382,46.916927,28.973806
+"Restaurantul ""Butoiaș""",,730,47.04854,28.77828
+Restaurantul ”Butoiaș”,1,6,47.04675,28.780489
+Răscrucea Orhei,,573,47.11508,28.86121
+Răscrucea Orhei,,592,47.11545,28.85987
+Răscrucea Truseni,,746,47.06283,28.74418
+Răscrucea Trușeni,,733,47.06405,28.74344
+Răscrucea Trușeni,407,418,47.063618,28.74271
+Răscrucea Trușeni,419,430,47.06263,28.74445
+S.A. Termoelectrica,219,262,47.027847,28.88917
+S.A. Termoelectrica,464,215,47.029156,28.8883
+S.A. ”Drumuri Chișinău”,,781,47.05746,28.78295
+S.A. ”Drumuri Chișinău”,,795,47.05764,28.78273
+Sanatoriul Bucuria,,1004,47.07927,29.09348
+Sanatoriul Bucuria,,1012,47.07974,29.09314
+Sanatoriul Speranța,,1005,47.07767,29.09889
+Sanatoriul Speranța,,1011,47.07776,29.09768
+Schinoasa,59,86,46.985035,28.77787
+Schinoasa,60,87,46.984966,28.778084
+Sf. Vineri,,776,46.99739,28.78373
+Spitalul Clinic Republican,,609,46.99554,28.83255
+Spitalul Clinic Republican,,653,46.99544,28.83262
+Spitalul Municipal nr. 1,157,191,47.005013,28.84204
+Spitalul Municipal nr. 1,168,207,47.005417,28.841816
+Spitalul pentru copii nr. 3,,162,46.985806,28.831947
+Spitalul pentru copii nr. 3,149,181,46.98613,28.83177
+Stația deservirii tehnice,,642,46.97408,28.85944
+Stație de Alimentare,,1025,47.08848,29.07069
+Stație de Alimentare,,1026,47.08858,29.07074
+Substația de Tracțiune nr. 55,301,349,47.05517,28.816074
+Substația deTracțiune nr. 55,307,346,47.05543,28.815859
+Teatrul de Operă și Balet,31,55,47.026806,28.829294
+Teatrul ”M.Eminescu”,10,26,47.0223,28.83582
+Telecentru,54,80,46.998993,28.808779
+Tohatin de jos (Poiana Nucului),,967,47.0517,28.93571
+Tohatin de jos (Poiana Nucului),,989,47.05165,28.9354
+"Trușeni, str. Ghidighici",409,420,47.07123,28.707932
+Universitaea de Medicină,,536,47.033375,28.817871
+Universitatea Agrară,,764,47.06009,28.80965
+Colegiul UTM,294,347,47.060673,28.809813
+Universitatea Pedagogică,113,142,47.03718,28.8121
+Universitatea Pedagogică,96,125,47.037094,28.811764
+Universitatea Tehnică,32,56,47.031178,28.82276
+Universitatea de Medicina,7,19,47.033504,28.819157
+Universitatea de Medicină,114,143,47.03411,28.81911
+Universitatea de Medicină,33,57,47.03435,28.818014
+Universitatea de Stat,49,74,47.018475,28.822954
+"Uzina Aschim ""intoarcere""",,534,47.02669,28.773691
+Uzina Experimentală ”InTeh”,178,218,47.01538,28.88676
+Uzina Mecanică Experimentală,227,273,47.025543,28.779312
+Uzina Mecanică Experimentală,230,276,47.02577,28.777851
+Uzina ”Aschim” Plecare,229,275,47.02669,28.773691
+Uzina ”Aschim” Sosire,228,274,47.026707,28.773983
+Uzina ”Etalon”,263,309,46.985474,28.88175
+Uzina ”Giuvaier”,266,312,46.990772,28.867628
+Asociația ”Introscop”,179,219,47.013004,28.8865
+"Vadul lui Vodă, Plaja",,1007,47.08342,29.10896
+"Vadul lui Vodă, Plaja",,1009,47.08342,29.10886
+"Vadul lui Vodă, Plaja, terminus",,1008,47.08713,29.109
+"Vadul lui Vodă, zona de odihnă",,1006,47.08255,29.10276
+"Vadul lui Vodă, zona de odihnă",,1010,47.08258,29.10271
+Vile,,884,46.89625,29.01991
+Vile,,894,46.89618,29.02001
+Vile,,910,46.96792,28.937
+Vile,,924,46.9679,28.93717
+Vile (drumul spre Cheltuitor),,965,47.048,28.91531
+Vile (drumul spre Cheltuitor),,991,47.04803,28.91509
+Vile (drumul spre Colonița),,944,47.04266,28.91714
+Vile (drumul spre Colonița),,956,47.04268,28.91693
+Zona Liberă ”Expo Business Chișinău”,362,376,46.930527,28.960173
+Zona Liberă ”Expo Business Chișinău”,373,387,46.93199,28.95861
+bd. C.Negruzzi,333,32,47.013565,28.850529
+bd. Cuza-Vodă,,645,46.98329,28.86267
+bd. Cuza-Vodă,,671,46.98822,28.86987
+bd. Cuza-Vodă,,695,46.9823,28.86081
+bd. Cuza-Vodă,,724,46.97466,28.84944
+bd. Cuza-Vodă,153,187,46.98345,28.86143
+bd. Cuza-Vodă,172,211,46.98242,28.862387
+bd. Cuza-Vodă,315,329,46.97804,28.855614
+bd. Cuza-Vodă,320,334,46.978737,28.85481
+"bd. Cuza-Vodă, 15",,680,46.98157,28.86
+"bd. Cuza-Vodă, 24",,696,46.97993,28.85719
+bd. D. Cantemir,,318,47.019165,28.851543
+bd. D. Cantemir,193,233,47.0191,28.85024
+bd. D. Cantemir,549,509,47.014114,28.856144
+bd. Dacia,136,166,46.98502,28.85584
+bd. Dacia,284,324,46.993862,28.847519
+bd. Dacia,288,339,46.9928,28.8459
+"bd. Dacia, Unitatea Militară",,863,46.93432,28.94844
+"bd. Dacia, Unitatea Militară",,876,46.93446,28.94882
+bd. Decebal,137,167,46.987522,28.857832
+bd. Decebal,154,188,46.98719,28.856422
+bd. Decebal,291,171,47.008316,28.860006
+bd. Grigore Vieru,74,102,47.02878,28.838835
+bd. Mircea cel Bătrân,125,154,47.037273,28.889938
+bd. Moscova,,767,47.05862,28.86668
+bd. Moscova,78,106,47.04548,28.86195
+bd. Renașterii Naționale,,659,47.03313,28.84642
+bd. Renașterii Naționale,119,148,47.044624,28.8479
+bd. Renașterii Naționale,250,296,47.04662,28.848629
+bd. Traian,134,164,46.978687,28.846209
+bd. Traian,144,176,46.985462,28.856224
+bd. Traian,171,210,46.985443,28.858097
+bd. Traian,314,328,46.981205,28.85113
+bd. Traian,321,335,46.98216,28.850021
+bd. Ștefan cel Mare și Sfânt,,660,47.01637,28.84484
+bd. Ștefan cel Mare și Sfânt,194,234,47.016277,28.846249
+bd. Ștefan cel Mare și Sfânt,202,245,47.016644,28.847445
+bd. Ștefan cel Mare și Sfânt,73,101,47.024353,28.834904
+"com. Bubuieci, str. Busuiocului",,1203,46.996426,28.934938
+"com. Bubuieci, str. Dosoftei",1,1104,46.98669,28.93224
+"com. Bubuieci, str. Dosoftei",1,1107,46.98672,28.93237
+"com. Bubuieci, str. Dumbravei",1,1102,46.99532,28.93525
+"str. Bubuieci, str. Livezilor",1,1110,46.97817,28.93694
+"sat. Bubuieci, str. Livezilor",1,1112,46.97829,28.93709
+"sat. Bubuieci, str. Stefan cel Mare 5",1,1109,46.97962,28.93359
+"sat. Bubuieci, str. Ștefan cel Mare 5",1,1113,46.97958,28.93386
+"com. Bubuiueci, Cimitirul nou",,1204,46.998573,28.93297
+"com. Ghidighici, Vile",,784,47.08078,28.76951
+"com. Ghidighici, Vile",,792,47.08046,28.76937
+"com. Ghidighici, str. Feroviarilor",,783,47.07285,28.77099
+"com. Ghidighici, str. Feroviarilor",,793,47.07328,28.77067
+"or. Codru, Dispanser Republican",,619,46.95162,28.83326
+"or. Codru, Dispanser Republican",,639,46.95279,28.83245
+"or. Codru, Institutul de Victicultură",,614,46.9758,28.83586
+"or. Codru, Institutul de Victicultură",,647,46.97576,28.83601
+"or. Codru, Spitalul Clinic de Psihiatrie",,618,46.95773,28.83172
+"or. Codru, Spitalul Clinic de Psihiatrie",,640,46.95804,28.83214
+"or. Codru, str. Costiujeni 56",,615,46.96451,28.83439
+"or. Codru, str. Costiujeni 56",,643,46.96459,28.83461
+"or. Codru, str. Dumbravei",,646,46.96215,28.83479
+"or. Codru, str. Turghenev",,620,46.94799,28.83661
+"or. Cricova, str. 31 August 1989",,580,47.13939,28.86579
+"or. Cricova, str. 31 August 1989",,586,47.13945,28.86549
+"or. Cricova, str. Alba Iulia",,575,47.12163,28.86661
+"or. Cricova, str. Alba Iulia",,590,47.12175,28.86643
+"or. Cricova, str. Aron Pumnul",,576,47.12528,28.8654
+"or. Cricova, str. Aron Pumnul",,589,47.12506,28.86527
+"or. Cricova, str. Luceafărul",,581,47.1413,28.8644
+"or. Cricova, str. Minerilor",,584,47.14543,28.8549
+"or. Cricova, str. Miorița",,582,47.13799,28.85939
+"or. Cricova, str. Miorița 40",,583,47.1422,28.85579
+"or. Cricova, str. Nucarilor",,577,47.12995,28.86523
+"or. Cricova, str. Nucarilor",,588,47.13013,28.86497
+"or. Cricova, str. Vasile Alecsandri",,579,47.13621,28.86721
+"or. Cricova, str. Vasile Alecsandri",,587,47.13646,28.86707
+"or. Cricova, str. Ștefan cel Mare",,585,47.14584,28.85736
+"or. Cricova, stradela Chișinăului",,578,47.13406,28.86659
+"or. Durlesti, str. Caucaz 35",,1097,47.01418,28.76707
+"or. Durlești, Academia de Administrare Publică",,752,47.00159,28.77624
+"or. Durlești, Liceul Teoretic Hyperion",,771,47.01866,28.75535
+"or. Durlești, Policlinica",,772,47.01583,28.74769
+"or. Durlești, str-la N. Dimo",,1173,47.01421,28.75172
+"or. Durlești, str. Bisericii",,770,47.019,28.76573
+"or. Durlești, str. Caucaz",,775,47.00602,28.76649
+"or. Durlești, str. Caucaz 101/1",,1095,47.0073,28.76691
+"or. Durlești, str. Caucaz 73A",,1096,47.01019,28.76694
+"or. Durlești, str. Caucaz 9",,1099,47.01777,28.7669
+"or. Durlești, str. Dimo 2",,773,47.01288,28.75591
+"or. Durlești, str. Dimo 27",,774,47.00923,28.76228
+"or. Durlești, str. Lermontov - orășel locativ",,753,46.99998,28.78002
+"or. Durlești, str. Livezilor",,749,47.0215,28.76728
+"or. Durlești, str. Petru Rareș",,750,47.01704,28.75078
+"or. Durlești, str. Vasile Lupu",,1088,47.01932,28.75976
+"or. Durlești, str. Ștefan Vodă",,1087,47.02653,28.77181
+or. Ialoveni,441,449,46.97111,28.766003
+"or. Sîngera, str. Chișinău",365,379,46.9197,28.971905
+"or. Sîngera, Liceul Teoretic ”Alexandru cel Bun”",,875,46.91253,28.97193
+"or. Sîngera, Liceul Teoretic ”Alexandru cel Bun”",367,381,46.912548,28.971764
+"or. Sîngera, str. A. Mateevici",,864,46.91066,28.97073
+"or. Sîngera, str. A. Mateevici",,874,46.91057,28.97076
+"or. Sîngera, str. Chișinău, 16",369,383,46.91856,28.974216
+"or. Sîngera, str. Dacia",,867,46.906,28.95283
+"or. Sîngera, str. Dacia",,871,46.90591,28.95289
+"or. Sîngera, str. Dealul Leului",,865,46.90937,28.96058
+"or. Sîngera, str. Dealul Leului",,873,46.90932,28.96088
+"or. Sîngera, str. Miorița",,877,46.91746,28.98109
+"or. Sîngera, str. Miorița",370,384,46.91818,28.98023
+"or. Sîngera, str. Mircea cel Bătrân",,866,46.90776,28.95695
+"or. Sîngera, str. Mircea cel Bătrân",,872,46.90776,28.95723
+"or. Sîngera, str. Tineretului",,878,46.91391,28.99108
+"or. Sîngera, str. Tineretului",,900,46.91443,28.99039
+"or. Vadul lui Vodă, Centru",,1014,47.08818,29.07914
+"or. Vadul lui Vodă, Centru",,1022,47.08752,29.07997
+"or. Vadul lui Vodă, Grădinița de copii",,1013,47.08559,29.08639
+"or. Vadul lui Vodă, Grădinița de copii",,1023,47.08556,29.08626
+"or. Vadul lui Vodă, Primăria",,1015,47.09172,29.07584
+"or. Vadul lui Vodă, Primăria",,1021,47.09153,29.07593
+"or. Vadul lui Vodă, Tabăra Cireșari",,1018,47.10271,29.06622
+"or. Vadul lui Vodă, str. Tatarbunar",,1019,47.09645,29.071
+"or. Vadul lui Vodă, str. Uzinelor",,1017,47.09647,29.07111
+"or. Vadul lui Vodă, str. Vasile Alecsandri",,1016,47.09402,29.07323
+"or. Vadul lui Vodă, str. Vasile Alecsandri",,1020,47.09358,29.07358
+or. Vatra Primaria,,744,47.07315,28.73677
+"or. Vatra, str. Ștefan Vodă",,742,47.07884,28.72794
+or. Vatra str. Iu. Gagarin,,745,47.07129,28.73907
+"s. Truseni, centru",413,424,47.07185,28.684298
+"s. Truseni, str. Ghidighici",,1133,47.07116,28.70737
+"sat. Bubuieci, Liceul Teoretic ”Toader Bubuiog”",,909,46.98092,28.93372
+"sat. Bubuieci, Liceul Teoretic ”Toader Bubuiog”",,925,46.98126,28.93391
+"sat. Bubuieci, str. Grigore Vieru",,908,46.98409,28.93123
+"sat. Bubuieci, str. Grigore Vieru",483,485,46.98433,28.93107
+sat. Budești,,993,47.06326,28.97228
+"sat. Budești, Centrul Comercial",,1030,47.06273,29.00064
+"sat. Budești, Centrul comercial",,997,47.06261,29.00091
+"sat. Budești, Liceul Teoretic",,1032,47.06556,28.98888
+"sat. Budești, Liceul Teotetic",,995,47.06555,28.98833
+"sat. Budești, Primăria",,1029,47.06398,29.0084
+"sat. Budești, Primăria",,998,47.06411,29.00883
+"sat. Budești, cotitura spre Cruzești",,1034,47.06332,28.97219
+"sat. Budești, str. Miorița",,1000,47.06808,29.0154
+"sat. Budești, str. Miorița",,1027,47.06798,29.01505
+"sat. Budești, str. Traian",,1033,47.06415,28.97931
+"sat. Budești, str. Traian",,994,47.06407,28.97932
+"sat. Budești, str. Vasile Alecsandri",,1028,47.06681,29.01314
+"sat. Budești, str. Vasile Alecsandri",,999,47.06676,29.01332
+"sat. Budești, str. Școlii",,1031,47.0651,28.99223
+"sat. Budești, str. Școlii",,996,47.06495,28.99238
+"sat. Bîc, Centru",,911,46.96619,28.93226
+"sat. Bîc, Magazinul alimentar",,914,46.95352,28.94229
+"sat. Bîc, Magazinul alimentar",,928,46.95356,28.94238
+"sat. Bîc, centru",,923,46.96617,28.93242
+"sat. Bîc, drumul spre Vile",,913,46.958,28.94017
+"sat. Bîc, drumul spre Vile",,921,46.9577,28.94042
+"sat. Bîc, stația terminus",,917,46.94431,28.95002
+"sat. Bîc, str. Grădinarilor, 135",,918,46.94769,28.94657
+"sat. Bîc, str. Grădinarilor, 182",,916,46.94677,28.9473
+"sat. Bîc, Î.P. Tăbăcăriei",,915,46.95054,28.94389
+"sat. Bîc, Î.P. Tăbăcăriei",,919,46.95064,28.94396
+"sat. Bîc, Școala",,912,46.96025,28.93888
+"sat. Bîc, Școala",,922,46.95991,28.93918
+"sat. Băcioi, Centru",,1041,46.91028,28.89077
+"sat. Băcioi, Grădinița de copii",,1071,46.91387,28.871
+"sat. Băcioi, Grădinița de copii",,1074,46.91397,28.87115
+"sat. Băcioi, Hamzeu",,1045,46.90819,28.91685
+"sat. Băcioi, str. Chișinăului",,1053,46.9122,28.88331
+"sat. Băcioi, str. Chișinăului",,1063,46.91207,28.88338
+"sat. Băcioi, str. Hlobeni",,1043,46.90772,28.90332
+"sat. Băcioi, str. Hlobeni",,1047,46.9078,28.90333
+"sat. Băcioi, str. Independenței",,1040,46.91051,28.88993
+"sat. Băcioi, str. Independenței 148",,1044,46.90772,28.91032
+"sat. Băcioi, str. Independenței 219",,1046,46.90756,28.91067
+"sat. Băcioi, str. Independenței 6",,1209,46.91411,28.86723
+"sat. Băcioi, str. Iu. Gagarin",,1042,46.90881,28.89765
+"sat. Băcioi, str. Iu. Gagarin",,1048,46.90887,28.89774
+"sat. Băcioi, str. Lămâiței",,1210,46.91419,28.8673
+"sat. Băcioi, str. Mihai Eminescu",,1039,46.9145,28.89054
+"sat. Băcioi, str. Mihai Eminescu",,1050,46.91446,28.89067
+"sat. Băcioi, str. Sf. Gheorghe",,1072,46.91322,28.87613
+"sat. Băcioi, str. Sf. Gheorghe",,1073,46.91335,28.87585
+"sat. Băcioi, str. Uzinelor",,1037,46.91915,28.8946
+"sat. Băcioi, str. Uzinelor",,1052,46.91914,28.89472
+"sat. Băcioi, str. Vasile Alecsandri",,1038,46.91648,28.89386
+"sat. Băcioi, str. Vasile Alecsandri",,1051,46.91652,28.89409
+"sat. Băcioi, str. Ștefan cel Mare și Sfânt",,1049,46.91046,28.89011
+"sat. Ciorescu, Complexul Sportiv Arena",,801,47.12726,28.8919
+"sat. Ciorescu, Complexul Sportiv Arena",,818,47.12714,28.89171
+"sat. Ciorescu, str. Albișoara",,799,47.12138,28.88398
+"sat. Ciorescu, str. Albișoara",,820,47.12144,28.88388
+"sat. Ciorescu, str. Alexandru cel Bun",,800,47.12377,28.89042
+"sat. Ciorescu, str. Alexandru cel Bun, Primăria Ciorescu",,816,47.13187,28.89392
+"sat. Ciorescu, str. Basistâi",,805,47.12997,28.90265
+"sat. Ciorescu, str. Ion Creangă",,804,47.1307,28.89943
+"sat. Ciorescu, str. Ion Creangă",,815,47.13086,28.89895
+"sat. Ciorescu, str. Mugurel",1,1168,47.11973,28.87875
+"sat. Ciorescu, str. Negruzzi, Primăria Ciorescu",,803,47.13176,28.89417
+"sat. Ciorescu, str. Renașterii",,819,47.12377,28.89026
+"sat. Ciorescu, str. Viilor (Gimnaziul nr. 45)",,802,47.1293,28.89279
+"sat. Ciorescu, str. Viilor (Gimnaziul nr. 45)",,817,47.12915,28.89253
+"sat. Colonita, str. Rasaritului",,1157,47.04263,28.96786
+"sat. Colonița, Brigada de Tractoare",,945,47.03618,28.94679
+"sat. Colonița, Brigada de Tractoare",,955,47.03584,28.94579
+"sat. Colonița, Centru",,947,47.04033,28.95997
+"sat. Colonița, Centru",,953,47.04033,28.95968
+"sat. Colonița, Liceul Teoretic Gh. Ghimpu",,949,47.04564,28.95935
+"sat. Colonița, Liceul Teoretic Gh. Ghimpu",,951,47.04568,28.95903
+"sat. Colonița, Primăria",,946,47.03823,28.95243
+"sat. Colonița, Primăria",,954,47.03813,28.95185
+"sat. Colonița, str. Budești",,948,47.04409,28.96301
+"sat. Colonița, str. Budești",,950,47.04762,28.95436
+"sat. Colonița, str. Stejarilor (terminus)",,1090,47.04669,28.94791
+"sat. Colonița, str. Ștefan cel Mare și Sfânt",,952,47.04378,28.96301
+"sat. Cruzești, stația terminus",,979,47.08589,28.97332
+"sat. Cruzești, str. Bună Vestire",,975,47.07773,28.97753
+"sat. Cruzești, str. Bună Vestire",,981,47.07703,28.97762
+"sat. Cruzești, str. Intemeitorul Codru",,976,47.07996,28.97419
+"sat. Cruzești, str. Romană",,974,47.07445,28.97727
+"sat. Cruzești, str. Romană",,982,47.07425,28.97712
+"sat. Cruzești, str. Intemeitorul Crudu",,980,47.08,28.97443
+"sat. Cruzești, str. Ștefan cel Mare și Sfânt, 61",,978,47.08585,28.96795
+"sat. Cruzești, str. Ștefan cel Mare și Sfânt, 69",,977,47.08375,28.96795
+"sat. Dobrogea, Cartier locativ",,886,46.89043,28.99519
+"sat. Dobrogea, Cartier locativ",,892,46.8903,28.99507
+"sat. Dobrogea, Stația terminus",,889,46.88331,28.98375
+"sat. Dobrogea, str. Florilor",,887,46.88674,28.99127
+"sat. Dobrogea, str. Florilor",,891,46.88696,28.99141
+"sat. Dobrogea, str. Serghei Lazo",,888,46.88323,28.99087
+"sat. Dobrogea, str. Serghei Lazo",,890,46.88325,28.99114
+"sat. Făurești, Penitenciarul nr. 10",,808,47.13741,28.89975
+"sat. Făurești, Penitenciarul nr. 10",,812,47.13751,28.89961
+"sat. Făurești, la Pod",,809,47.14188,28.89728
+"sat. Făurești, la Pod",,811,47.14183,28.8971
+"sat. Făurești, stația terminus",,810,47.14711,28.8945
+"sat. Ghidighici, Arena Sportivă",,785,47.0874,28.77153
+"sat. Ghidighici, Arena Sportivă",,791,47.08734,28.7715
+"sat. Ghidighici, Primăria",,786,47.08931,28.7618
+"sat. Ghidighici, Primăria",,790,47.08921,28.76184
+"sat. Ghidighici, stația terminus",,788,47.09601,28.76522
+"sat. Ghidighici, str. V. Costin",,787,47.0927,28.76033
+"sat. Ghidighici, str. V. Costin",,789,47.09265,28.76021
+sat. Goian,,806,47.13298,28.90677
+sat. Goian,,814,47.13338,28.90691
+"sat. Grătiești, Centrul de Sănătate",,847,47.09293,28.83082
+"sat. Grătiești, Liceul Teoretic",,828,47.09872,28.82013
+"sat. Grătiești, Liceul Teoretic",,842,47.09852,28.82024
+"sat. Grătiești, Primăria",,829,47.10002,28.81864
+"sat. Grătiești, Primăria",,841,47.10073,28.81784
+"sat. Grătiești, str. C. Brâncuși",,848,47.09589,28.8311
+"sat. Grătiești, str. C. Brâncuși",,854,47.09581,28.83098
+"sat. Grătiești, str. Catalan",,849,47.09881,28.83139
+"sat. Grătiești, str. Catalan",,853,47.09865,28.83125
+"sat. Grătiești, str. Grâului",,850,47.10283,28.83178
+"sat. Grătiești, str. Grâului",,852,47.10269,28.83164
+"sat. Grătiești, str. Luceafărul",,825,47.08815,28.83215
+"sat. Grătiești, str. Luceafărul",,845,47.08793,28.83223
+"sat. Grătiești, str. Prieteniei",,826,47.09055,28.82903
+"sat. Grătiești, str. Prieteniei",,844,47.09033,28.82907
+"sat. Grătiești, str. Ion Dumeniuc (stația terminus)",,851,47.10641,28.83192
+"sat. Grătiești, str. Veronica Micle",,830,47.10543,28.81439
+"sat. Grătiești, str. Veronica Micle",,840,47.10526,28.81438
+"sat. Grătiești, str. Ștefan cel Mare și Sfânt 10",,827,47.09355,28.8253
+"sat. Grătiești, str. Țărnii",,831,47.10778,28.81233
+"sat. Grătiești, str. Țărnii",,839,47.10772,28.81226
+"sat. Grătiești, Școala Primară nr. 55",,855,47.09391,28.83078
+"sat. Hulboaca, Gimnaziul nr. 93",,835,47.12158,28.79333
+"sat. Hulboaca, Magazin",,834,47.11729,28.79822
+"sat. Hulboaca, Magazin",,836,47.1172,28.79817
+"sat. Hulboaca, str. Sf. Vineri",,833,47.11442,28.80247
+"sat. Hulboaca, str. Sf. Vineri",,837,47.11411,28.80287
+"sat. Hulboaca, str. Ștefan cel Mare și Sfânt 16",,832,47.11213,28.80612
+"sat. Hulboaca, str. Ștefan cel Mare și Sfânt 16",,838,47.1119,28.80625
+"sat. Revaca, str. A. Donici (Stația terminus)",,869,46.9112,28.94004
+"sat. Revaca, str. Ștefan cel Mare și Sfânt",,868,46.90852,28.94378
+"sat. Revaca, str. Ștefan cel Mare și Sfânt",,870,46.9086,28.94357
+or. Stăuceni,,595,47.0917,28.8631
+or. Stăuceni,,596,47.09097,28.86243
+"or. Stăuceni, magazinul Materiale de construcție",,572,47.10228,28.86383
+"or. Stăuceni, str. Livezilor",,929,47.10213,28.86472
+"or. Stăuceni, str. M. Frunze",,930,47.10204,28.86781
+"or. Stăuceni, str. Miorița",,931,47.10191,28.87188
+"or. Stăuceni, str. Salcâmilor",,932,47.10143,28.87454
+"or. Stăuceni, str. Stamati",,934,47.0949,28.87068
+"or. Stăuceni, str. Unirii",,933,47.09628,28.8737
+sat. Tohatin,,968,47.05952,28.94808
+sat. Tohatin,,988,47.05953,28.94796
+"sat. Tohatin, str. 31 August 1989",,970,47.06178,28.95582
+"sat. Tohatin, str. 31 August 1989",,986,47.06186,28.95576
+"sat. Tohatin, str. Vadul lui Vodă",,969,47.06092,28.95092
+"sat. Tohatin, str. Vadul lui Vodă",,987,47.06105,28.95108
+sat. Truseni Centru,,1135,47.07206,28.68471
+satul Bâc,354,367,46.96856,28.914274
+satul Bâc,381,396,46.968925,28.91414
+sos. Balcani,104,133,47.04157,28.763363
+sos. Balcani,105,134,47.041096,28.764086
+"sos. Balcani, 7",,738,47.06442,28.79605
+sos. Hîncesti,,565,46.997692,28.805185
+"sos. Muncesti, Gimnaziul 31 (La cerință)",1,1218,46.98343,28.8958
+sos. Muncești,14,36,47.00948,28.861479
+"sos. Muncești, Cartierul Codru",360,374,46.93872,28.947681
+"sos. Muncești, Cartierul Codru",375,389,46.93866,28.948048
+"sos. Muncești, Gimnaziul nr. 49",462,372,46.94313,28.940191
+"sos. Muncești, Gimnaziul nr. 49",463,391,46.943623,28.939451
+"sos. Muncești, Școala Profesională nr. 4",359,373,46.941433,28.943052
+"sos. Muncești, Școala Profesională nr. 4",376,390,46.941814,28.942596
+stația Revaca,357,370,46.951977,28.929363
+stația Revaca,378,393,46.95193,28.929539
+str-la 27 August,504,461,46.93969,28.790276
+str-la 27 August,528,482,46.986675,28.94617
+str-la Busuiocului,,1115,46.97093,28.82517
+str-la Florării,253,299,47.03112,28.863298
+str-la Florării,254,300,47.030903,28.863478
+str-la Studenților,,702,47.06219,28.84883
+str-la Studenților,,713,47.06224,28.85005
+str-la Școlii,1,1111,46.97833,28.94026
+str. 27 August,527,481,46.988396,28.947758
+str. 31 August 1989 (Manastirea Ciuflea),,1205,47.01193,28.84555
+str. A. Hâjdeu,203,246,47.02043,28.85292
+str. A. Pușkin,544,503,47.031654,28.849209
+str. A.Mateevici,199,242,47.00936,28.836128
+str. A.Pușkin,161,196,47.02132,28.828648
+str. A.Pușkin,553,513,47.031532,28.849808
+str. Aeroport,345,357,46.93802,28.932524
+str. Aeroport,347,359,46.938545,28.933105
+str. Alba-Iulia,,1141,47.04103,28.7642
+str. Albișoara,,593,47.03409,28.84506
+str. Albișoara,,728,47.03826,28.82528
+str. Albișoara,116,145,47.038246,28.8256
+str. Albișoara,550,510,47.016663,28.856419
+"str. Albișoara, 8",547,506,47.016468,28.856258
+str. Albița,383,398,46.98248,28.897215
+str. Alecu Russo,,665,47.04203,28.86807
+str. Alecu Russo,121,150,47.04415,28.862682
+str. Alecu Russo,526,480,46.98941,28.94201
+str. Alecu Russo,86,114,47.037186,28.8874
+"str. Alexandru cel Bun, 2",442,450,46.968903,28.766317
+"str. Alexandru cel Bun, 2",459,472,46.968807,28.766579
+"or. Stăuceni, str. Alexei Mateevici",396,413,47.09138,28.86352
+str. Andrei Izbaș,,964,47.04021,28.90447
+str. Andrei Izbaș,,992,47.04023,28.90436
+str. Andrei Vartic,457,470,46.962715,28.767473
+str. Anton Crihan,50,75,47.012863,28.82798
+str. Arborilor,,606,47.00364,28.83798
+str. Arborilor,,656,47.00386,28.838
+str. Armenească,11,28,47.01967,28.839682
+str. Armenească,160,195,47.01708,28.83492
+str. Armenească,166,203,47.01672,28.835302
+str. Armenească,29,53,47.020176,28.839172
+str. Aron Pumnul,,973,47.07044,28.97651
+str. Bariera Sculeni,36,60,47.042843,28.794151
+str. Bariera Sculeni,4,11,47.0423,28.79498
+str. Basarabia,450,458,46.94434,28.77633
+str. Basarabia,451,464,46.94427,28.77657
+str. Bogdan-Voievod,120,149,47.04327,28.855968
+str. Bogdan-Voievod,42,66,47.043217,28.860842
+str. Bogdan-Voievod,89,117,47.04415,28.8597
+str. Bucovinei (stația terminus),,689,47.06855,28.88794
+str. Bucovinei 5,(A 5),1169,47.06783,28.89438
+str. Bucovinei 5,A5,1170,47.06775,28.89436
+str. București,,604,47.01355,28.8382
+str. București,158,193,47.01209,28.842417
+str. București,163,199,47.02841,28.817776
+str. București,200,243,47.01229,28.840548
+str. București,308,235,47.01246,28.84056
+str. București,48,73,47.02217,28.826014
+str. Budești,,939,47.02724,28.87894
+str. Budești,,961,47.02726,28.87886
+str. Budeștii Noi,,971,47.0669,28.97586
+str. Burebista,,598,46.97874,28.86901
+str. Burebista,152,186,46.97911,28.867516
+str. Burebista,173,212,46.979195,28.866783
+str. Butucului,,648,46.98688,28.86815
+str. Butucului,,672,46.98617,28.86671
+str. Băcioii Noi,,1036,46.94966,28.91301
+str. Băcioii Noi,,904,46.95009,28.91432
+str. Băcioii Noi,343,354,46.949596,28.914
+str. Băcioii Noi,349,362,46.950294,28.913399
+str. Băcioii Noi,356,369,46.95661,28.92577
+str. Băcioii Noi,379,394,46.957077,28.925623
+"str. Băcioii Noi, Cartier locativ",,905,46.9536,28.92275
+"str. Băcioii Noi, Cartier locativ",,906,46.95302,28.92117
+str. C. Brâncuși,143,175,46.98908,28.858084
+"str. Calea Ghidighici, Uzina de Asfalt",,782,47.06657,28.77888
+"str. Calea Ghidighici, Uzina de Asfalt",,794,47.06599,28.7789
+str. Cartușa,436,444,47.015858,28.748018
+str. Caucaz,433,440,47.006138,28.766478
+str. Causeni,17,40,46.997555,28.874928
+str. Causeni,22,45,46.997715,28.874949
+str. Ceucari,,703,47.06167,28.84474
+str. Ceucari,,712,47.06174,28.84647
+str. Ceucari,259,305,47.055096,28.84959
+str. Ciocana,510,523,47.01969,28.88293
+str. Ciocana,519,532,47.019714,28.88287
+str. Ciuflea,270,205,47.01349,28.84718
+str. Ciuflea,271,192,47.01245,28.845871
+str. Cișmelelor,439,448,47.021698,28.7676
+str. Cobzarilor,,1154,46.97501,28.814327
+str. Codrilor,,541,47.03675,28.76157
+str. Codrilor,,549,47.03681,28.761185
+str. Columna,115,144,47.036274,28.822552
+str. Columna,311,71,47.02745,28.833588
+str. Columna,531,491,47.027042,28.835299
+str. Columna,95,123,47.03704,28.820312
+str. Constantin Brâncuși,,1167,46.99045,28.85859
+str. Constantin Stere,222,264,47.02504,28.816566
+str. Constantin Stere,238,284,47.025673,28.817724
+str. Constituției,233,279,47.023212,28.792887
+str. Constituției,244,269,47.024387,28.79252
+str. Constituției,327,270,47.025623,28.792707
+str. Constructorilor,389,406,47.088425,28.871525
+"or. Stăuceni, str. Constructorilor",393,410,47.088398,28.870869
+str. Cornului,224,267,47.022106,28.799608
+str. Cornului,234,280,47.0219,28.800581
+str. Costiujeni,,613,46.98173,28.83709
+str. Costiujeni,133,163,46.981422,28.839464
+str. Costiujeni,148,180,46.98272,28.836914
+str. Cucorilor,,704,47.06114,28.84123
+str. Cucorilor,,711,47.06116,28.84214
+str. D. I. Aldea-Teodorovici,98,127,47.02827,28.796228
+str. D.Râșcanu,252,298,47.035587,28.86183
+str. D.Râșcanu,255,301,47.035114,28.862055
+str. Dimineții,15,37,47.005043,28.867474
+str. Dimineții,24,49,47.00555,28.86721
+str. Doina 150,,706,47.0654,28.83363
+str. Doina 150,,708,47.06472,28.83393
+"str. Doina, Cimitirul Sf. Lazăr",,707,47.06874,28.83232
+"str. Doina, Cimitirul Sf. Lazăr",,823,47.06904,28.83211
+"str. Doina, Cimitirul Sf. Lazăr",,926,47.06859,28.83216
+"str. Doina, Combinatul Servicii Funerare",,824,47.07364,28.83047
+"str. Doina, Combinatul Servicii Funerare",,846,47.07345,28.83034
+str. Drumul Schinoasei 118,,1126,46.98003,28.82338
+str. Drumul Schinoasei 31,,1117,46.98096,28.82334
+str. Drumul Schinoasei 72,,1123,46.9859,28.82237
+str. Drumul Viilor,,561,47.004227,28.810343
+str. Drumul Vilelor,,1130,47.04881,28.7387
+str. Drumul Vilelor,,1138,47.04873,28.73866
+"or. Stăuceni, str. Dumitru Matcovski",391,408,47.09424,28.869564
+str. Durlesti,,1128,47.0413,28.75145
+str. Elena Alistar,,1156,46.98527,28.80436
+str. Eugen Coca,223,265,47.02224,28.80878
+str. Eugen Coca,236,282,47.022198,28.80975
+str. Eugen Doga,46,70,47.02947,28.839127
+str. F. Tolbuhin,,722,47.05801,28.79216
+str. Florilor,,701,47.0602,28.86309
+str. Florilor,,715,47.05999,28.86348
+str. Florilor,505,462,46.940773,28.786638
+str. Florilor,90,118,47.043602,28.852608
+str. Fulgulești,283,323,46.993393,28.852026
+str. Făurești,511,524,47.022305,28.883247
+str. Făurești,518,531,47.021755,28.88309
+str. George Coșbuc,411,422,47.07227,28.69694
+str. George Coșbuc,415,426,47.07222,28.69683
+str. George Coșbuc,446,454,46.956604,28.769
+str. Gh. Codreanu,337,268,47.02269,28.796465
+str. Gheorghe Asachi,67,95,47.001137,28.821842
+str. Gheorghe Cașu,,607,47.00159,28.8378
+str. Gheorghe Cașu,,655,47.00157,28.83796
+str. Gheorghe Tudor,52,78,47.00493,28.821396
+str. Gheorghe Tudor,68,96,47.00354,28.824196
+str. Ghidighici,2,7,47.045288,28.78499
+str. Ghidighici,38,62,47.046124,28.783178
+str. Ghidighici,417,428,47.071095,28.707594
+str. Ginta Latină,,972,47.06842,28.97618
+str. Ginta Latină,85,113,47.037857,28.889374
+str. Gospodarilor 2,1,1216,46.973186,28.936695
+str. Gospodarilor 2,1,1217,46.973145,28.936764
+str. Grenoble,,1083,46.97756,28.84529
+str. Grenoble,,675,46.9727,28.85429
+bd. Cuza-Vodă,,698,46.97377,28.84847
+str. Grenoble,130,160,46.990845,28.822067
+str. Grenoble,146,178,46.978664,28.845583
+str. Grenoble 106/4,,1119,46.98965,28.82119
+str. Grigore Ureche,410,421,47.071236,28.70445
+str. Grigore Ureche,416,427,47.071224,28.703762
+str. Grădina Botanică,352,365,46.981617,28.898071
+str. Grădina Botanică,382,397,46.979977,28.901964
+str. Grătiești,388,405,47.089188,28.868435
+"or. Stăuceni, str. Grătiești",394,411,47.08885,28.868704
+str. Haiducilor,,984,47.06838,28.97602
+str. Hristo Botev,169,208,46.9932,28.84727
+str. Hristo Botev,286,337,46.987007,28.844868
+str. Ialoveni,312,83,46.994415,28.796446
+str. Ialoveni,339,89,46.99435,28.797014
+str. Ialoveni,427,434,46.994476,28.794388
+str. Iazului,247,293,47.057686,28.84772
+str. Iazului,260,306,47.058025,28.84767
+str. Igor Vieru,,628,47.05074,28.88878
+str. Igor Vieru,,686,47.05185,28.89789
+str. Igor Vieru,,692,47.05173,28.89771
+str. Igor Vieru,128,158,47.051907,28.890875
+str. Igor Vieru,82,110,47.05047,28.89012
+str. Igor Vieru 11,1,1103,46.99058,28.93401
+str. Igor Vieru 11,1,1108,46.99063,28.93413
+str. Independenței,,1035,46.97879,28.85574
+str. Independenței (stația terminus),,1064,46.97871,28.85482
+str. Independenței,,697,46.97781,28.85399
+str. Independenței,135,165,46.98218,28.85152
+str. Independenței,145,177,46.98143,28.850126
+str. Independenței,313,326,46.985535,28.845066
+str. Independenței,318,332,46.978058,28.863577
+"str. Independenței, 48",316,331,46.978092,28.864536
+str. Ioan Botezatorul,,1129,47.04639,28.74285
+str. Ioan Botezatorul,,1139,47.04628,28.74287
+str. Ion Creangă,111,140,47.0282,28.796263
+str. Ion Creangă,241,288,47.02979,28.801868
+"or. Stăuceni, str. Ion Creangă",392,409,47.090637,28.870468
+"str. Ion Inculeț, 85",,605,47.00622,28.8381
+"str. Ion Inculeț, 85",,658,47.00617,28.83825
+str. Ion Pelivan,100,129,47.02959,28.787884
+str. Ion Pelivan,497,500,47.031574,28.790922
+str. Ion Pelivan,498,516,47.031532,28.79118
+str. Ismail,,676,47.00982,28.83726
+str. Ismail,12,30,47.01686,28.843939
+str. Ismail,201,244,47.0153,28.84493
+str. Ismail,27,52,47.016445,28.844835
+str. Ismail,326,204,47.01317,28.840595
+str. Ismail,546,505,47.020565,28.855833
+str. Ismail,551,511,47.021366,28.856014
+str. Kiev,,667,47.03871,28.85813
+str. Kiev,256,302,47.03869,28.85808
+str. Kiev,43,67,47.039677,28.85936
+str. Kiev,77,105,47.04018,28.85976
+str. Lech Kaczynski,,566,47.00259,28.807474
+str. Livada,455,468,46.957424,28.768972
+str. Livadarilor,,1147,46.99027,28.80388
+str. Livadarilor,,1148,46.99028,28.80398
+str. Liviu Deleanu,103,132,47.039288,28.768145
+str. Liviu Deleanu,106,135,47.038155,28.770147
+str. Liviu Deleanu,491,494,47.03913,28.769773
+str. Liviu Deleanu (șos. Balcani),,716,47.04689,28.76707
+"str. Liviu Deleanu, 3",563,521,47.042706,28.770113
+str. Liviu Rebreanu,454,467,46.955097,28.76976
+str. M. Lermontov,431,438,47.000237,28.779823
+"str. N. M. Spătaru, Zona Industrială",1,1219,47.06852,28.89758
+"str. N. M. Spătaru, Zona Industrială",1,1220,47.06838,28.89731
+str. M.Eminescu,524,478,46.984673,28.931686
+str. Maria Dragan,,940,47.03058,28.88222
+str. Maria Dragan,,960,47.03107,28.8833
+str. Maria Drăgan,509,522,47.016922,28.882658
+str. Maria Drăgan,516,529,47.028797,28.883816
+"str. Maria Drăgan, 38",520,533,47.0166,28.882471
+str. Matei Basarab,,663,47.0535,28.87258
+str. Matei Basarab,40,64,47.05491,28.865229
+str. Matei Basarab,80,108,47.055473,28.86568
+str. Melestiu,,779,47.0058,28.8476
+str. Melestiu,,797,47.00584,28.84753
+"str. Melestiu, stația terminus",,778,47.00614,28.84544
+str. Meșterul Manole,,942,47.03406,28.89198
+str. Meșterul Manole,,958,47.03355,28.89029
+str. Meșterul Manole,124,153,47.0366,28.88827
+str. Meșterul Manole,215,258,47.01268,28.887455
+str. Mihai Eminescu,532,492,47.023884,28.840158
+str. Mihai Eminescu,70,98,47.015446,28.826506
+str. Mihai Viteazul,297,352,47.04435,28.8323
+str. Mihai Viteazul,94,122,47.03792,28.82492
+str. Mihail Kogălniceanu,309,236,47.010433,28.837835
+str. Mihail Kogălniceanu,71,99,47.01896,28.82731
+str. Mihail Sadoveanu,,624,47.04485,28.88186
+str. Mihail Sadoveanu,,629,47.04944,28.88344
+str. Mihail Sadoveanu,123,152,47.03826,28.884523
+str. Mihail Sadoveanu,87,115,47.0384,28.884672
+"str. Mihail Sadoveanu, 17",,631,47.04666,28.88345
+"str. Mihail Sadoveanu, 22",,625,47.04665,28.88358
+"str. Mihail Sadoveanu, 28",,626,47.04936,28.8836
+str. Minsk,300,314,46.996857,28.861465
+str. Minsk,341,38,47.002823,28.869389
+str. Minsk,500,47,47.002174,28.870094
+str. Miorița,273,320,46.992504,28.818539
+str. Miorița,63,91,46.99697,28.809
+str. Mircești,,719,47.0636,28.80427
+str. Mircești,,763,47.06301,28.80469
+str. Mircești,306,345,47.05077,28.821417
+str. Mircești 21,,765,47.05831,28.81408
+"str. Mircești, 21",,718,47.05863,28.81362
+str. Miron Costin,,664,47.04805,28.87028
+str. Miron Costin,41,65,47.049145,28.863123
+str. Miron Costin,79,107,47.049885,28.863573
+str. Mitr. Dosoftei,329,124,47.038105,28.815855
+str. Mitr. G.Bănulescu-Bodoni,164,201,47.022755,28.826284
+str. Mitr. Varlaam,533,493,47.022118,28.839828
+str. Moldovița,,858,47.05507,28.8411
+str. Moldovița,,861,47.05452,28.84127
+str. Movileni,182,222,47.00199,28.895916
+str. Movileni,213,256,47.002464,28.895622
+str. N. Dimo,88,116,47.04359,28.86618
+str. N. Dimo 11,,1159,47.03982,28.86676
+str. N. Stănescu,,1158,46.97455,28.8637
+str. N. Titulescu,140,172,47.000015,28.859846
+str. N. Zelinski,268,315,46.992756,28.859545
+str. N. Zelinski,282,322,46.9929,28.858284
+str. N.Dimo,122,151,47.043255,28.867258
+"str. N.Dimo, 2",435,442,47.013077,28.755632
+"str. N.Dimo, 27",434,441,47.00931,28.762383
+str. N.Gribov,,537,47.02953,28.76999
+str. N.Testemițanu,437,445,47.018417,28.755247
+str. N.Titulescu,139,169,47.000744,28.860098
+str. N.Zelinski,138,168,46.993813,28.859228
+str. N.Zelinski,142,174,46.99246,28.858854
+str. N.Zelinski,156,190,46.99247,28.84904
+str. Natalia Gheorghiu,,608,46.99801,28.83513
+str. Natalia Gheorghiu,,654,46.99842,28.8356
+str. Negreșteni,188,228,47.014893,28.873716
+str. Negreșteni,207,250,47.014748,28.873644
+str. Negru Vodă,,1068,46.96305,28.86105
+str. Negru Vodă,,1077,46.96327,28.86095
+str. Nicolae Costin,,1127,47.04233,28.77022
+str. Nicolae Costin,,699,47.04266,28.77004
+str. Nicolae Dimo,,662,47.0589,28.87343
+str. Nicolae Gribov,,553,47.029457,28.769915
+str. Nicolae H.Costin,492,495,47.042362,28.7703
+"str. Nicolae H.Costin, 48",562,520,47.04118,28.774649
+"str. Nicolae H.Costin, 61",493,496,47.04038,28.776054
+str. Nicolae Iorga,298,197,47.023712,28.825111
+str. Nicolae Milescu Spătaru,,684,47.04345,28.89806
+str. Nicolae Milescu Spătaru,,694,47.04343,28.8978
+str. Nicolae Testemitanu,,1093,46.9928,28.82923
+str. Nicolai Sulac,,688,47.06126,28.89766
+str. Nicolai Sulac,,690,47.061,28.89751
+str. Nicolai Zelinski,,649,46.99311,28.86522
+str. Nufărului,,1067,46.96513,28.85827
+str. Nufărului,,1078,46.96531,28.85821
+str. Onisifor Ghibu,,131,47.03586,28.775202
+str. Onisifor Ghibu,107,136,47.03499,28.776548
+str. Onisifor Ghibu,494,497,47.03895,28.78041
+str. Onisifor Ghibu,561,519,47.039516,28.779354
+str. Otovasca,,937,47.02024,28.87359
+str. Otovasca,181,221,47.007004,28.893312
+str. Otovasca,214,257,47.007996,28.892397
+str. P. Ceaikovski,240,287,47.026947,28.80259
+str. P. Ceaikovski,243,290,47.025204,28.802912
+str. Pandurilor,,651,46.99706,28.86129
+str. Pandurilor,16,39,46.99947,28.872644
+str. Pandurilor,23,46,46.99927,28.873066
+str. Pantelimon Halippa,445,453,46.95881,28.768274
+str. Paris,101,130,47.032646,28.781626
+str. Paris,108,137,47.031986,28.782658
+str. Paul Gore,351,364,46.985306,28.892233
+str. Paul Gore,384,399,46.98582,28.89128
+str. Pescarusilor,,740,47.05623,28.80063
+str. Pescărușilor,,758,47.05566,28.80386
+str. Petre Ungureanu,340,179,46.981472,28.839724
+str. Petricani,,721,47.05876,28.78898
+str. Petricani,305,350,47.049988,28.822153
+str. Petricani 198,,756,47.05288,28.81599
+str. Petricani 204,,757,47.05415,28.81103
+"str. Petricani, 21",,725,47.05325,28.81421
+"str. Petricani, 86",292,343,47.044296,28.83265
+str. Petrodava,512,525,47.026154,28.883692
+str. Petrodava,517,530,47.025414,28.883472
+str. Petru Rareș,543,502,47.0368,28.84146
+str. Petru Rareș,554,514,47.03762,28.840578
+str. Petru Zadnipru,,632,47.04405,28.88251
+str. Petru Zadnipru,,683,47.04306,28.89141
+str. Petru Zadnipru,126,156,47.043842,28.890629
+str. Petru Zadnipru,84,112,47.043022,28.88996
+"str. Petru Zadnipru, 3",,623,47.04406,28.88431
+str. Pietrarilor,,1145,46.99826,28.80663
+str. Pietrarilor,,563,47.001247,28.804424
+str. Pietrarilor,55,81,46.998173,28.806639
+"str. Plaiului, or. Codru",,1213,46.96877,28.83361
+"str. Plaiului, or. Codru",,1214,46.96853,28.83346
+str. Podul Înalt,,938,47.02486,28.87587
+str. Podul Înalt,,962,47.02474,28.87586
+str. Potirnichii 48/1,,1125,46.97058,28.82517
+str. Prieteniei,453,466,46.95203,28.771511
+str. Prof. Ion Dumeniuk,,687,47.05547,28.89783
+str. Prof. Ion Dumeniuk,,691,47.05582,28.8976
+str. Prof. Ion Dumeniuk,129,159,47.05699,28.891628
+str. Prof. Ion Dumeniuk,81,109,47.056072,28.890867
+str. Puhoi,,1069,46.95709,28.86466
+str. Puhoi,,1076,46.95707,28.86484
+str. Putnei,,856,47.04648,28.84713
+str. Putnei,1,1215,47.052,28.84599
+str. Păcii,387,404,47.091225,28.86454
+"or. Stăuceni, str. Păcii",395,412,47.091255,28.866364
+str. Pădurii,,602,46.97938,28.89292
+str. Pădurilor,,637,46.97937,28.88961
+str. Romana,45,69,47.03196,28.84282
+str. Romana,75,103,47.032604,28.844433
+str. Romană,,594,47.02876,28.84987
+str. S. Lazo,162,198,47.026913,28.820305
+str. S. Lunchevici,,983,47.07191,28.97663
+str. S.Lazo,325,22,47.02887,28.82596
+str. S.Lazo,440,200,47.02627,28.821049
+str. Salcâmilor,,603,46.97963,28.89743
+str. Salcâmilor,,636,46.97971,28.89547
+str. Sarmizegetusa,,670,46.99205,28.86612
+str. Sarmizegetusa,267,313,46.99322,28.86509
+str. Schinoasa Deal 44,,1151,46.979,28.81097
+str. Schinoasa Deal 53/11,,1155,46.976498,28.81312
+str. Schinoasa Deal 54,,1152,46.97569,28.81356
+str. Schinoasa Deal 87,,1153,46.97063,28.81835
+"str. Schinoasa Deal, Gimnaziul nr. 42",,1150,46.98386,28.80585
+Lacul,,880,46.9165,29.00968
+Lacul,,898,46.91653,29.00983
+str. Sf. Maria,,1114,46.96687,28.82643
+str. Sf. Vineri,430,437,46.997513,28.78381
+str. Sihastrului,,1146,46.99637,28.80152
+str. Sihastrului,56,82,46.996372,28.801563
+str. Sihastrului,62,90,46.995724,28.800901
+str. Sitarului 11,,1116,46.97661,28.82365
+str. Sitarului 11,,1124,46.97664,28.82353
+str. Socoleni,,710,47.06031,28.838
+str. Socoleni,246,292,47.061436,28.845993
+str. Socoleni,261,307,47.062057,28.845846
+str. Socoleni,386,402,47.062263,28.855192
+str. Socoleni,397,414,47.06172,28.854563
+str. Socoleni 3,,1091,47.06217,28.85424
+str. Spicului,,754,46.99566,28.78538
+str. Spicului,429,436,46.995857,28.785486
+str. Spiru Haret,444,452,46.960854,28.767633
+str. Straseni,,739,47.0568,28.79802
+str. Strășeni,,759,47.05698,28.79775
+str. Studenților,,678,47.05866,28.86757
+str. Studenților,,700,47.05939,28.86767
+str. Studenților,,714,47.06172,28.85554
+str. Studenților,39,63,47.058582,28.867634
+str. Sucevița,495,498,47.03711,28.784103
+str. Sucevița,560,518,47.037823,28.78291
+str. Tadeus Malinovschi,,1121,46.99022,28.82079
+str. Teilor,155,189,46.989746,28.852888
+str. Teilor,170,209,46.98823,28.853989
+str. Teilor,322,336,46.98399,28.847548
+str. Teilor,324,327,46.98328,28.848154
+str. Tighina,,907,47.0199,28.84741
+str. Tighina,159,194,47.0145,28.83875
+str. Tighina,275,317,47.015537,28.841064
+str. Tighina,506,463,46.94256,28.782331
+"str. Tighina, stația terminus (Gara Centrală)",,1163,47.01894,28.84599
+str. Titu Maiorescu,545,504,47.026455,28.852625
+str. Titu Maiorescu,552,512,47.027523,28.85258
+str. Toader Bubuiog,529,483,46.98433,28.9435
+str. Tolbuhin,,760,47.0581,28.79251
+str. Toma Alimoș,,1221,47.04031,28.75319
+str. Toma Alimoș,,1222,47.04014,28.75323
+str. Toma Ciorbă,8,20,47.031677,28.82182
+str. Tomis,18,41,46.993286,28.879992
+str. Tomis,534,48,46.993156,28.880396
+str. Trandafirilor,289,340,46.99608,28.84652
+str. Tudor Vladimirescu,251,297,47.03871,28.857914
+str. Tîrgoviște,,1161,47.03968,28.90898
+str. Tîrgoviște,,1162,47.03985,28.908855
+str. Uzinelor,183,223,46.99846,28.896397
+"str. Uzinelor, 188",479,476,46.990685,28.912903
+"str. Uzinelor, 188",485,487,46.990982,28.91272
+str. V. Alecsandri,,1118,46.98562,28.82257
+str. V. Belinski,239,286,47.022213,28.803764
+str. V. Belinski,242,289,47.029682,28.8018
+str. V. Belinski,336,266,47.021885,28.803444
+str. V.Dokuceaev,272,239,47.002605,28.818073
+str. V.Dokuceaev,53,79,47.00288,28.816935
+str. Vadul lui Vodă,175,214,47.032536,28.888683
+str. Vadul lui Vodă,220,263,47.032684,28.88963
+"str. Vadul lui Vodă, Termocentrala nr. 1",,936,47.0242,28.86698
+str. Valea Crucii,,677,46.97256,28.85432
+str. Valea Crucii,151,185,46.9773,28.87045
+str. Valea Crucii,174,213,46.976757,28.870447
+"str. Valea Crucii, 10",,674,46.97438,28.8603
+str. Valea Dicescu,,559,47.00356,28.813883
+str. Valea Iazului,525,479,46.986626,28.935953
+str. Valea Rădiului,58,85,46.98733,28.780548
+str. Valea Trandafirilor,,780,47.00764,28.84935
+str. Valea Trandafirilor,,796,47.00762,28.84927
+str. Varnița,,612,46.9854,28.90623
+str. Varnița,,634,46.98528,28.90571
+str. Vasile Alecsandri,,569,47.02414,28.84263
+str. Vasile Alecsandri,426,433,47.017677,28.833511
+str. Vasile Badiu,,857,47.05179,28.8459
+str. Vasile Badiu,249,295,47.051163,28.85015
+str. Vasile Badiu,258,304,47.05162,28.8507
+str. Vasile Harea,295,348,47.059258,28.811407
+str. Vasile Lupu,225,271,47.02349,28.790812
+str. Vasile Lupu,232,278,47.023525,28.789698
+str. Vasile Lupu,235,281,47.021896,28.804813
+str. Vasile Lupu,488,446,47.01933,28.76067
+str. Veronica Micle,490,490,47.020184,28.837088
+str. Viilor,364,378,46.92371,28.967976
+str. Viilor,371,385,46.92364,28.968403
+str. Vl. Korolenko,66,94,46.99787,28.820234
+str. Vlaicu Pârcălab,165,202,47.01985,28.830688
+str. Voluntarilor,180,220,47.01153,28.88811
+str. Voluntarilor,212,255,46.998966,28.895391
+str. Vovinteni,,551,47.033924,28.764917
+str. Vovințeni,,539,47.034092,28.764963
+str. Zadnipru,,622,47.04382,28.88903
+"str. schinoasa Deal, Gimnaziul nr. 42",,1149,46.98372,28.80585
+str. Ștefan Neaga,112,141,47.03246,28.805365
+str. Ștefan Neaga,97,126,47.03258,28.805304
+str. Ștefan cel Mare și Sfânt 10,,843,47.09387,28.82482
+"Întovărășirile Pomicola ""Mugurel""",,1131,47.05736,28.72778
+Școala Profesională nr. 7,513,526,47.029503,28.88399
+"str. Uzinelor, 105",184,224,47.002403,28.890448
+"str. Uzinelor, 66",211,254,47.002804,28.889614
+șos. Balcani,,1142,47.04378,28.76037
+șos. Balcani,,761,47.05899,28.78827
+șos. Balcani,,768,47.04162,28.76325
+"șos. Balcani, 7",,762,47.06432,28.79604
+"șos. Hâncești, Gara Auto Sud-Vest",61,88,46.99166,28.7893
+șos. Hîncești,334,77,47.00647,28.825056
+șos. Hîncești,460,473,46.970634,28.766329
+șos. Muncești,,611,46.98223,28.90299
+șos. Muncești,,635,46.98135,28.90179
+"șos. Muncești, 426",353,366,46.978905,28.90371
+"șos. Muncești, 801",363,377,46.92862,28.96315
+"șos. Muncești, 801",372,386,46.92861,28.96361
+"șos. Muncești, 810",361,375,46.93651,28.95152
+"șos. Muncești, 810",374,388,46.936665,28.95163
+"șos. Muncești, 616",355,368,46.964115,28.919155
+"șos. Muncești, 616",380,395,46.963406,28.920462
+str. Ion Pelivan,109,138,47.029861,28.786957
+str. 31 August 1989,269,316,47.022505,28.829573
+str. Vasile Alecsandri,390,407,47.092253,28.871276
+"Calea Ieșilor, 103",421,431,47.061421,28.746276
+str. Pantelimon Halippa,456,469,46.955055,28.769808
+str. Mircea Eliade,458,471,46.964784,28.767127
+"str. Uzinelor, 204",480,477,46.988944,28.918908
+"str. Uzinelor, 204",484,486,46.98898,28.919618
+sos. Balcani,,545,47.040459,28.75379
+sos. Balcani,,546,47.040459,28.75379
+str. Gh. Codreanu,,555,47.022764,28.795402
+str. Gh. Codreanu,,556,47.022764,28.795402
+str. Cornului,,557,47.021872,28.800799
+str. Cornului,,558,47.021872,28.800799
+str. Pietrarilor,,564,47.001248,28.804424
+str. Petru Rares,,567,47.017114,28.75145
+str. Valea Apelor,,617,46.95696,28.83739
+str. Ismail,,657,47.02118,28.85605
+str. Albișoara,,668,47.03409,28.84505
+bd. Dacia,,681,46.98348,28.86151
+șos. Balcani,,720,47.06449,28.79613
+str. Strășeni,,723,47.05629,28.80039
+Piața D. Cantemir,,729,47.03818,28.8091
+"Or. Vatra, Baza auto",,736,47.07789,28.73098
+"Or. Vatra, str. Martisorului",,737,47.077321,28.731522
+str. Martisorului,,743,47.07723,28.73168
+str. Socoleni,,766,47.06228,28.85373
+"or. Sîngera, str. Miorița",,901,46.91753,28.98077
+Drumul spre sat. Dobrogea,,902,46.90306,28.98694
+Drumul spre sat. Dobrogea,,903,46.90306,28.98695
+str. Otovasca,,963,47.01998,28.87338
+"sat. Băcioi, Livezilor",,1054,46.9167,28.87891
+"sat. Băcioi, str. 31 August 1989",,1055,46.9203,28.87499
+"sat. Băcioi, str. Livezilor",,1056,46.91654,28.87899
+"sat. Băcioi, str. Chișinăului",,1057,46.91208,28.88315
+"sat. Băcioi, str. Lozioara",,1058,46.9042,28.88543
+"sat. Băcioi, str. Lozioara, 39",,1059,46.90165,28.89071
+sat. Frumușica,,1060,46.89896,28.89181
+"sat. Băcioi, str. Lozioara, 39",,1061,46.90184,28.89082
+"sat. Băcioi, str. Lozioara",,1062,46.90419,28.88559
+bd. Cuza-Vodă,,1066,46.97376,28.84846
+Răscrucea Băcioi,,1070,46.91414,28.86459
+Răscrucea Băcioi,,1075,46.91412,28.86474
+sat. Brăila,,1079,46.91582,28.84422
+sat. Străisteni 1,,1080,46.9091,28.86099
+sat. Străisteni 2,,1081,46.90842,28.86298
+"sat. Băcioi, str. Chișinăului",,1082,46.91202,28.88331
+"sat. Băcioi, str. Ștefan cel Mare și Sfânt",,1085,46.9106,28.89013
+"sat. Băcioi, str. Chișinăului",,1086,46.91224,28.88326
+Policlinica Oncologica,,1094,46.98996,28.82558
+"or. Durlești, str. aucaz 9",,1098,47.01773,28.76691
+str. Bacioi Noi (Angar),comanda,1100,46.94561111,28.90038889
+str. Miorita,,1122,46.99241,28.8185
+Drumul spre Dumbrava,,1132,47.06869,28.72382
+Primaria com. Truseni,,1134,47.07259,28.69293
+Primaria com. Truseni,,1136,47.07248,28.69289
+sos. Balcani,,1140,47.04125,28.75236
+Moldexpo,,1166,47.01694,28.80443
+str. Petrarilor,,1171,46.99824,28.80665
+"or. Durlești, str-la N. Dimo",,1172,47.01427,28.75182
+Gara Auto Sud-Est,,1174,46.99173,28.78946
+str. Pietrăriei 2/2,,1175,47.05462,28.77767
+str. Pruncul 44,,1176,47.06178,28.77538
+str. Pruncul 1/1,,1177,47.06848,28.77199
+str. Constructorilor 12,,1178,47.06996,28.76786
+str. Calea Chișinăului,,1179,47.07391,28.74868
+str. Plopilor,,1180,47.07574,28.74136
+"or. Vatra, str. Alexandru cel Bun 19",,1181,47.07513,28.73744
+"or. Vatra, str. Alexandru cel Bun 12",,1182,47.075601,28.738017
+"or. Vatra, str. Plopilor",,1183,47.07551,28.74187
+str. Calea Chișinăului,,1184,47.07398,28.74815
+str. Feroviarilor,,1185,47.07327,28.75008
+str. Constructorilor,,1186,47.07017,28.76312
+str. Pruncul 2,,1187,47.06843,28.77182
+"Piata Auto, str. Pruncul",,1188,47.06227,28.77459
+str. Pietrariei 3,,1189,47.057671,28.775531
+str. Pietrariei 1/2,,1190,47.05469,28.77697
+"or. Sîngera, str. Aerogării",,1193,46.924004,28.963662
+"or. Sîngera, str. Aerogării",,1194,46.923995,28.963579
+or. Sîngera. str. S. Lazo,,1195,46.920761,28.961799
+"or. Sîngera, str. S. Lazo",,1196,46.921277,28.962039
+"or. Sîngera, str. Sf. Maria",,1197,46.91902,28.959281
+"or. Sîngera, str. Sf. Maria",,1198,46.918902,28.959408
+"or. Sîngera, str. Primăverii (terminus)",,1199,46.917243,28.959154
+"or. Sîngera, str. Primăverii",,1200,46.917101,28.959239
+"or. Sîngera, str. Bogdan Vodă",,1201,46.923229,28.967926
+.,,1202,46.91638,28.97429
+Cotitura spre s. Stăisteni,,1206,46.91453,28.86185
+Cotitura spre s. Străisteni,,1207,46.91443,28.8617
+Pod s. Băcioi,,1208,46.91431,28.8655
+PMAN,,1211,47.02524,28.83106
+sat. Condrița,,1212,47.057093,28.539497
+str. D. Cantemir,,1227,46.99043,28.94472
+LT „Dante Alighieri”,,1230,47.02557,28.78922
+"bd. Cuza-Vodă, 36/4",,1231,46.97607,28.85143
+"bd. Cuza-Vodă, 37",,1232,46.97617,28.85174
+"Or. Vatra, str. Lacului (terminus)",,1233,47.08507,28.73996
+str. Acad. Natalia Gheorghiu,1235,1234,46.99987082,28.84318585
+Manastirea ”Sf.Andrei”,,1235,47.00706926,28.76458888
+str. Caucaz (temporar),,1237,47.00558,28.76781
+Primaria or. Durlești (temporar),,1238,47.01908,28.76634
+"or. Durlesti, str. Livezilor 46",,1239,47.02632,28.76753
+"or. Durlesti, str. Livezilor 80",,1240,47.02435,28.76276
+"or. Durlesti, str. Vasile Lupu",,1241,47.020637,28.759502
+"or. Durlesti, str. Alexandru cel Bun",,1242,47.01915,28.76633
+"or. Durlesti, Uzina Aschim",,1243,47.02743,28.7723
+"or. Vatra, str. Ion Vatamanu",,1244,47.0813,28.73395
+"or. Vatra, str. Ion Vatamanu",,1245,47.08129,28.73385
+"or. Vatra, str. Lacului",,1246,47.082678,28.736021
+"or. Vatra, str. Lacului",,1247,47.082731,28.735936
+"Parcul ,,Alunelul”",1,1248,47.03902,28.80346
+str. Tighina (hala de carne),1,1249,47.01853,28.8454
+Centrul de Cultură,,1250,46.90589,28.9488
+Centrul de Cultură,,1251,46.90582,28.94879
+str. Miorița (Gradinița),,1252,46.916549,28.980085
+șos. Balcani,,1253,47.04147391,28.75105001
+"or. Cricova, str-la Chișinăului",,1254,47.13368,28.8663
+str. Andrei Lupan,,1255,47.04967,28.84642
+"sat. Grătiești, str. Miorița",,1256,47.10218,28.83159
+"sat. Bubuieci, str. Toader Bubuiog",,1257,46.98369,28.93295
+"sat. Bubuieci, str. Ștefan cel Mare și Sfânt",,1258,46.98365,28.9328
+Alimentara,,1259,46.90742,28.98691
+Alimentara,,1260,46.9077,28.98699
+"or. Sîngera, str. Tineretului",,1261,46.91387,28.99025
+str. Haiducilor,,1262,46.99253,28.80295
+str. Haiducilor,,1263,46.99276,28.80262
+str. Miron Costin,,1264,47.0492105,28.86520104
+"or. Cricova, str. N. Milescu Spătaru 3/1",,1265,47.136012,28.858478
+"or. Cricova, str. Petru Ungureanu 7C",,1266,47.13162506,28.86138807
+"or. Cricova, str. Minerilor 15",,1267,47.14306324,28.85805954
+"or. Cricova, str. Petru Ungureanu",,1268,47.12749,28.86436
+or. Cricova str. 31 august 1989,,1269,47.13911,28.8632
+"or. Cricova, str. 31 August 1989 6A",,1270,47.13762,28.858859
+"or. Cricova, str. Petru Ungureanu 16",,1271,47.13412261,28.85968264
+"or. Cricova, str. Petru Ungureanu 36",,1272,47.13094943,28.86171575
+"or. Cricova, str. Chișinăului",,1273,47.12713,28.86459
+str. Drumul Viilor,,1274,47.0016,28.80531
+str. Drumul Viilor 10/2,,1275,47.00322,28.80864
+str. Academiei,,1276,47.00477,28.81165
+str. Academiei 7,,1277,47.00232,28.81513
+str. Academiei 3,,1278,47.00029,28.81781
+str. Calea Mosilor 15,,1280,47.033,28.85133333
+str. Calea Mosilor 7A,,1281,47.02794444,28.85788889
+str. Calea Mosilor 1B,,1282,47.02394444,28.86127778
+str. Calea Basarabiei 4,,1283,47.01972222,28.86372222
+str. Tabacaria Veche,,1284,47.01652778,28.86680556
+str. Haltei,,1285,47.00847222,28.87480556
+str. Calea Basarabiei 34,,1286,46.99511111,28.88886111
+str. Calea Basarabiei 42,,1287,46.99,28.89697222
+str. Lunca Bicului,,1288,46.98613889,28.90508333
+str. Varnita 22,,1289,46.98905556,28.89997222
+str. Varnita 12,,1290,46.99480556,28.89158333
+str. Varnita 6/1,,1291,46.99880556,28.88588889
+str. Uzinelor 12A,,1292,47.00730556,28.87716667
+str. Uzinelor 8/1,,1293,47.01077778,28.87416667
+str. Varnita 2/12,,1294,47.0189992,28.86562405
+Piata Calea Basarabiei,,1295,47.02619444,28.85994444
+str. Calea Mosilor 6,,1296,47.02980556,28.85663889
+str-la Andrei Doga,,1297,47.03452778,28.84916667
+str. Calea Mosilor 18,,1298,47.03197222,28.85405556
+"or. Cricova, str. Chișinăului 107",,1299,47.14230767,28.86396502
+Jolly Alon,,1300,47.02596334,28.82572733
+str. Sfatul Tarii,,1301,47.02804033,28.82626377
+str. A. Saharov,,1302,47.0375327,28.86502367
+str. A. Saharov,,1303,47.0375327,28.86502367
+str. D. Riscanu,,1304,47.03713423,28.86888093
+str. Zimbrului,,1305,47.03575054,28.86968523
+Institutul Muncii,,1306,47.03572393,28.86983359
+str. D. Riscanu,,1307,47.03667655,28.86564811
+str. D. Riscanu,,1308,47.0368096,28.86562469
+str. A. Saharov,,1309,47.03852322,28.8649219
+str. Kiev,,1310,47.03891066,28.85798862
+str. Bucovinei (Arena Terminus),,1311,47.07026483,28.86383811
+"str. Uzinelor, 142",,1312,46.99373006,28.90875902
+str. Mihai Viteazul,,1313,47.14479649,28.89694332
+str. Mihai Viteazul,,1314,47.14438313,28.897028
+str. Pietrăriei,,1315,47.05751797,28.77664831
+"sat. Ciorescu, str. Mugurel",,1316,47.1198,28.87933

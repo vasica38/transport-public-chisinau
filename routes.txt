@@ -1,0 +1,88 @@
+route_long_name,route_short_name,agency_id,route_desc,route_type,route_id,route_color,route_text_color
+Universitatea Agrară - or. Vatra,16,PUA,Universitatea Agrară - Calea Ieșilor - or. Vatra -  pentru zilele de odihnă,3,43,,
+Aeroport - Piața Marii Adunări Naționale,30,RTEC,,11,22,7E71B2,
+Gara Auto Sud-Vest - Gara,17,RTEC,,11,16,177041,FFFFFF
+Gara Auto Sud-Vest - Gara Auto Nord,9,RTEC,,11,15,A2D9F6,FFFFFF
+Parcul de Troleibuze nr. 2 - str. V.Dokuceaev,20,RTEC,,11,27,EDB370,FFFFFF
+Parcul de trol-ze nr. 2 - str. Bariera Sculeni,5,RTEC,,11,3,323F8F,FFFFFF
+Piata D. Cantemir - or. Vatra,16,PUA,Piata D. Cantemir - or. Vatra - Piata D. Cantemir,3,96,,
+Piata D. Cantemir - str. N. Testemitanu,8,PUA,Universitatea de Medicină - PMAN - Piața de Păsări - Spitalul Clinic Republican,3,85,,
+Universitatea Agrară - Grădina Publică,29,RTEC,,11,21,2D2B29,FFFFFF
+Universitatea de Medicină - or. Durlesti,33,RTEC,,11,37,,
+bd. C.Negruzzi - sat. Bubuieci,37,RTEC,,11,30,663A1B,FFFFFF
+bd. Cuza - Vodă - str. Bucovinei,5,PUA,,3,42,A6CE3A,FFFFFF
+bd. Dacia - str. Constituției,4,RTEC,,11,20,F18143,FFFFFF
+bd. Mircea cel Bătrân - Parcul ”La izvor”,23,RTEC,,11,6,713B54,FFFFFF
+bd. Mircea cel Bătrân - str. A.Mateevici,12,RTEC,,11,5,A9D4B0,FFFFFF
+bd. Mircea cel Bătrân - str. Miorița,24,RTEC,,11,28,EA5570,FFFFFF
+bd. Mircea cel Bătrân - str. V.Dokuceaev,13,RTEC,,11,11,B5CC4C,FFFFFF
+bd. Moscova - str. Miorița,10,RTEC,,11,4,6B3936,FFFFFF
+bd. Traian - Parcul ”La izvor”,8,RTEC,,11,7,E41E24,FFFFFF
+bd. Traian - str. A.Pușkin,2,RTEC,,11,9,D7B56D,FFFFFF
+"com. Bubuieci, str. Gr. Vieru - bd. Dacia",36,PUA,com. Bubuieci - bd. Dacia,3,88,,
+or. Chișinău - or. Ialoveni,36,RTEC,,11,29,2579B3,FFFFFF
+"or. Codru, str. Potirnichii - str. Academiei",15,PUA,Str. Potirnichii - str. G. Asachi - str. Academiei - str. Miorița,3,90,,
+or. Durlești - str. Sarmizegetusa,1,RTEC,,11,13,FBED00,
+or. Durlești - str. V. Alecsandri,35,RTEC,,11,26,119747,
+sat. Bubuieci (str. Ștefan cel Mare) - str. Meșterul Manole,21,PUA,com. Bubuieci - sec. Ciocana,3,89,,
+str. A. Mateevici - com. Stăuceni,32,RTEC,,11,24,1C6592,FFFFFF
+str. Alba-Iulia - bd. Dacia,22,RTEC,,11,8,EF7F1A,
+str. Alba-Iulia - sat. Truseni,6,PUA,str. Alba-Iulia - s. Dumbrava - s. Truseni,3,91,,
+str. Alba-Iulia - str. Burebista,38,RTEC,,11,31,,
+str. Alba-Iulia - str. Miorița,3,RTEC,,11,12,727270,FFFFFF
+str. Ceucari - bd. Mircea cel Bătrân,26,RTEC,,11,18,F4B6D3,
+str. Ceucari - str. A. Mateevici,25,RTEC,,11,17,727270,FFFFFF
+str. Ceucari - str. Burebista,28,RTEC,,11,33,,
+str. Ceucari - str. Ion Creangă,27,RTEC,,11,19,7F71B6,FFFFFF
+str. Henri Coandă - or. Codru,9,PUA,Universitatea de Medicină - PMAN - Piața de Păsări - Spitalul Clinic Republican - str. Costiujeni,3,39,,
+"str. I. Creanga - or. Durlesti, Policlinica",12,PUA,"str. I. Creanga - or. Durlesti, Policlinica - str. Caucaz",3,86,,
+str. Independenței - com. Băcioi (Hamzeu),4,PUA,Tur/Retur: Chișinău - Băcioi (Hamzeu),3,63,,
+str. Ismail - bd. Mircea cel Bătrân,23,PUA,Centrul Mamei și a Copilului - Î.M.”Parcul Urban de Autobuze” - bd.Meșterul Manole,3,41,756FB3,FFFFFF
+str. Ismail - com. Băcioi (Hamzeu),49,PUA,Chișinău - Băcioi (Hamzeu),3,69,,
+str. Ismail - or. Durlești,11,PUA,Teatrul de Operă și Balet - Piața D.Cantemir - or. Durlești - Gara Auto de Sud - Piața de Păsări,3,45,,
+str. Ismail - or. Sîngera - sat. Revaca,18,PUA,șos. Muncești,3,52,,
+str. Ismail - or. Sîngera - sat. Revaca,44,PUA,bd. Dacia,3,54,,
+str. Ismail - sat. Dobrogea,33,PUA,,3,53,,
+str. Ismail - șos. Muncești,65,PUA,,3,62,54C5CF,
+str. Liviu Deleanu - str. Doina,26,PUA,,3,44,2E3092,FFFFFF
+str. Melestiu - sat. Ghidighici,46,PUA,,3,46,,
+str. Meșterul Manole - str. Alba-Iulia,21,RTEC,,11,10,713B54,FFFFFF
+str. Miorița - str. Schinoasa Deal,14B,PUA,str. Miorița - str. Sihastrului - str. Schinoasa Deal,3,92,,
+str. Tighina - or. Vadul lui Vodă,31,PUA,,3,58,,
+str. Tighina - sat. Bubuieci - sat. Bîc,39,PUA,,3,51,,
+str. Tighina - sat. Colonița,24,PUA,,3,56,,
+str. Tighina - sat. Cruzești,38,PUA,,3,57,,
+str. Tighina - sat. Trușeni,34,RTEC,,11,25,E61C84,FFFFFF
+str. Uzinelor - str. A. Mateevici,16,RTEC,,11,32,352D82,FFFFFF
+str. Uzinelor - str. A.Mateevici,7,RTEC,,11,14,31A1E2,FFFFFF
+str. Valea Crucii - bd. Moscovei,19,PUA,,3,40,EE2022,FFFFFF
+str. Vasile Alecsandri - com. Stăuceni,37,PUA,,3,55,,
+str. Vasile Alecsandri - or. Cricova,2,PUA,str. A.Pușkin - Circul - Calea Orheiului - sat. Stăuceni,3,38,,
+str. Vasile Alecsandri - sat. Ciorescu,47,PUA,,3,47,,
+str. Vasile Alecsandri - sat. Făurești,48,PUA,,3,48,,
+str. Vasile Alecsandri - sat. Grătiești (str. Prieteniei),10,PUA,,3,49,,
+str. Vasile Alecsandri - sat. Grătiești - sat. Hulboaca,28,PUA,,3,50,,
+str. Henri Coandă - or. Codru (Tur/Retur: str. Valea Apelor,9A,PUA,Valea Apelor - Tur/Retur,3,60,000000,
+str. Independenței - sat. Străisteni - sat. Brăila - sat. Băcioi (Hamzeu),4A,PUA,Chișinău - Străisteni - Brăila - Hamzeu (Tur/Retur),3,64,000000,
+str. Independenței - sat. Străisteni - sat. Brăila - sat. Băcioi (str. Hlobeni),4B,PUA,Chișinău - Străisteni - Brăila - Hlobeni (Tur/Retur),3,65,000000,
+str. Independenței - com. Băcioi (str. Hlobeni),4Hl,PUA,Hlobeni,3,66,000000,
+str. Independenței - sat. Brăila - sat. Străisteni - sat. Băcioi (Hamzeu),4C,PUA,Chișinău - Brăila - Străisteni - Hamzeu (Tur),3,67,000000,
+str. Independenței - sat. Brăila - sat. Străisteni - sat. Băcioi (str. Hlobeni),4D,PUA,Chișinău - Brăila - Străisteni - Hlobeni (Tur),3,68,000000,
+str. Ismail - com. Băcioi (sat. Frumușica),49A,PUA,Chișinău - Băcioi - Frumușica (Tur/Retur),3,70,000000,
+str. Ismail - com. Băcioi (B/T),49B,PUA,Chișinău - Băcioi - Brigada de tractoare (Tur/Retur),3,71,000000,
+str. Ismail - sat. Frumușica - sat. Băcioi (Hamzeu),49C,PUA,Tur: Chișinău - Băcioi - Frumușica - Hamzeu,3,72,000000,
+str. Ismail - sat. Frumușica - sat. Băcioi (B/T),49D,PUA,Tur: Chișinău - Frumușica - Băcioi (Brigada de tractoare),3,73,000000,
+str. Ismail - sat. Brăila - sat. Băcioi (B/T),49E,PUA,Tur: Chișinău - Brăila - Băcioi (Brigada de Tractoare),3,74,000000,
+str. Ismail - sat. Băcioi (B/T) - sat. Frumușica,49F,PUA,Tur: Chișinău - Băcioi (Brigada de tractoare) - Frumușica,3,75,000000,
+str. Ismail - or. Sîngera (str. 31 August 1989),18A,PUA,str. Ismail - șos. Muncești - Sîngera (31 August 1989),3,76,000000,
+str. Ismail - str. Tineretului - sat. Dobrogea,33B,PUA,str. Ismail - str. Tineretului - str. Dobrogea,3,77,000000,
+str. Ismail - sar. Revaca,44B,PUA,Dispecerat Ismail - str. Bacioi Noi - sat. Revaca,3,78,000000,
+99,C-A,PUA,,3,99,000000,
+sat. Bacioi (Hamzeu) - sat. Braila - str. Independentei,4E,PUA,,3,104,000000,
+Universitatea Agrara - str. Pruncul - or. Vatra,16B,PUA,,3,105,000000,
+str. Tighina - or. Vadul lui Vodă,31B,PUA,"din sat. Budești spre or. Chișinău, str. Tighina",3,110,000000,
+str. Ismail - or. Sîngera (str. Orhei),18B,PUA,,3,112,000000,
+str. Henri Coandă - M. Kogălniceanu - or. Codru,9AM,PUA,str. M. Kogalniceanu / str. Bucuresti,3,127,000000,
+bd. Moscova - or. Cricova (str. Minerilor),52,PUA,,3,133,000000,
+str. Vasile Alecsandri - or. Codru (str. Schinoasa Deal),14,PUA,,3,134,000000,
+str. Henri Coanda - str. Varnita,50,PUA,str. Petricani - Calea Mosilor - Calea Basarabiei - str. Varnita,3,136,000000,
